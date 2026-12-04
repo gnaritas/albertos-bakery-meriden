@@ -50,7 +50,7 @@ tf = font(30)
 tx = 76
 for ch in tag:
     d.text((tx, 300), ch, font=tf, fill=CRUST)
-    tx += d.textlength(ch, font=tf) + 6
+    tx += d.textlength(ch, font=tf) + 2
 # opening line
 d.text((76, 372), "Opening Saturday, December 5, 2026", font=font(40), fill=INK_SOFT)
 # address line

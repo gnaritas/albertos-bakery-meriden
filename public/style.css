@@ -81,7 +81,7 @@ a:hover { color: var(--crust); }
 .band.alt { background: var(--flour2); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 .cards {
   list-style: none; margin: 0; padding: 0;
-  display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px;
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 14px;
 }
 .cards li {
   background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 18px;
@@ -127,7 +127,7 @@ footer .fine { color: var(--foot-fine); font-size: 0.88rem; margin-top: 14px; }
 /* ---- mobile ---- */
 @media (max-width: 760px) {
   .topbar { justify-content: space-between; }
-  .nav { order: 3; width: 100%; justify-content: space-between; gap: 2px; }
+  .nav { order: 3; width: 100%; justify-content: center; gap: 2px 6px; }
   .nav a { padding: 8px 6px; font-size: 0.9rem; }
   .tel { padding: 8px 12px; font-size: 0.9rem; }
   .visit-grid { grid-template-columns: 1fr; }
